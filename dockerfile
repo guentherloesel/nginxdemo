@@ -5,7 +5,7 @@ USER root
 # Copy the demo page into nginx default web root.
 COPY --chown=nginx:nginx index.html /usr/share/nginx/html/index.html
 COPY --chown=nginx:nginx robots.txt /usr/share/nginx/html/robots.txt
-COPY nginx.conf /opt/k8s-demo/default.conf.template
+COPY nginx.conf /opt/k8s-demo/default.conf
 COPY nginx.main.conf /opt/k8s-demo/nginx.main.conf
 COPY start-nginx.sh /usr/local/bin/start-nginx
 RUN sed -i 's/\r$//' /usr/local/bin/start-nginx \
