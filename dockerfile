@@ -13,6 +13,6 @@ RUN sed -i 's/\r$//' /usr/local/bin/start-nginx \
 
 EXPOSE 8080
 
-USER nginx
+USER 101
 
 CMD ["/usr/local/bin/start-nginx"]
